@@ -93,7 +93,7 @@ Water-Quality-Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/riyanshigaur8-ai/Water-Quality-Prediction.git
 cd Water-Quality-Prediction
 ```
 
@@ -168,3 +168,4 @@ The detailed model comparison and evaluation results are available in the `resul
 ## Disclaimer
 
 This project is developed for educational and research purposes. Actual drinking-water safety must be determined through appropriate laboratory testing and applicable water-quality standards.
+
