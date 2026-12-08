@@ -1,0 +1,25 @@
+{
+    "project": "Water Quality Prediction",
+    "selected_model": "Random Forest",
+    "features": [
+        "ph",
+        "Hardness",
+        "Solids",
+        "Chloramines",
+        "Sulfate",
+        "Conductivity",
+        "Organic_carbon",
+        "Trihalomethanes",
+        "Turbidity"
+    ],
+    "target": "Potability",
+    "cross_validation_macro_f1": 0.647772428568149,
+    "test_metrics": {
+        "Accuracy": 0.6570121951219512,
+        "Precision": 0.5748792270531401,
+        "Recall": 0.46484375,
+        "F1 Score": 0.5140388768898488,
+        "F1 Macro": 0.6245106045226629,
+        "ROC-AUC": 0.6627197265624999
+    }
+}
